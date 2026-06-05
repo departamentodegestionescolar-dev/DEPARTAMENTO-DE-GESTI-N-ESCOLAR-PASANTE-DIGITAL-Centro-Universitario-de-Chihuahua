@@ -1,0 +1,64 @@
+.titulo1{
+
+    font-size: 60px;
+    background-color: rgb(12, 96, 192);
+    color: rgb(255, 255, 255);
+
+}
+
+.titulo2{
+
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(12, 96, 192);
+}
+
+
+.titulo3{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo4{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo5{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo6{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo7{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo8{
+
+    color: rgb(1, 134, 243);
+}
+
+.titulo9{
+    color: rgb(255, 255, 255);
+    background-color:  rgb(12, 96, 192);
+}
+
+.titulo10{
+
+    color: rgb(255, 255, 255);
+    background-color:  rgb(12, 96, 192);
+}
+
+body{
+
+background-image: url(wep1.png)
+
+
+
+}
